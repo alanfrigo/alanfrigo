@@ -1,0 +1,417 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="256" viewBox="0 0 960 256" role="img">
+<title>6,146 GitHub contributions in the last year, through 2026-12-20</title>
+<style>
+text { fill:#b3bde7; font:15px monospace }
+.total { fill:#ffedbc; font:bold 24px monospace }
+rect { width:13px; height:13px; rx:2px }
+.l0 { fill:#2b3150 } .l1 { fill:#206158 } .l2 { fill:#279678 } .l3 { fill:#45cfa4 } .l4 { fill:#8affdf }
+@media (prefers-reduced-motion:no-preference) {
+  .satellite { animation:orbit 15s linear infinite }
+  @keyframes orbit {
+    0% { transform:translateX(0); opacity:0 }
+    4%, 96% { opacity:1 }
+    100% { transform:translateX(832px); opacity:0 }
+  }
+}
+</style>
+<path fill="#161a35" d="M0 0H960V256H0Z"/>
+<text x="22" y="37" class="total">6,146 contributions in the last year</text>
+<text x="935" y="35" text-anchor="end">Dec 20, 2026</text>
+<path stroke="#393865" stroke-dasharray="3 5" d="M66 55H911"/>
+<rect class="l0" x="66" y="94"/>
+<rect class="l0" x="66" y="110"/>
+<rect class="l1" x="66" y="126"/>
+<rect class="l0" x="66" y="142"/>
+<rect class="l0" x="66" y="158"/>
+<rect class="l0" x="66" y="174"/>
+<rect class="l0" x="66" y="190"/>
+<rect class="l0" x="82" y="94"/>
+<rect class="l0" x="82" y="110"/>
+<rect class="l0" x="82" y="126"/>
+<rect class="l0" x="82" y="142"/>
+<text x="82" y="83">Jan</text>
+<rect class="l0" x="82" y="158"/>
+<rect class="l0" x="82" y="174"/>
+<rect class="l0" x="82" y="190"/>
+<rect class="l0" x="98" y="94"/>
+<rect class="l0" x="98" y="110"/>
+<rect class="l1" x="98" y="126"/>
+<rect class="l0" x="98" y="142"/>
+<rect class="l1" x="98" y="158"/>
+<rect class="l1" x="98" y="174"/>
+<rect class="l0" x="98" y="190"/>
+<rect class="l0" x="114" y="94"/>
+<rect class="l1" x="114" y="110"/>
+<rect class="l1" x="114" y="126"/>
+<rect class="l1" x="114" y="142"/>
+<rect class="l1" x="114" y="158"/>
+<rect class="l1" x="114" y="174"/>
+<rect class="l0" x="114" y="190"/>
+<rect class="l0" x="130" y="94"/>
+<rect class="l1" x="130" y="110"/>
+<rect class="l1" x="130" y="126"/>
+<rect class="l1" x="130" y="142"/>
+<rect class="l1" x="130" y="158"/>
+<rect class="l1" x="130" y="174"/>
+<rect class="l1" x="130" y="190"/>
+<rect class="l1" x="146" y="94"/>
+<rect class="l1" x="146" y="110"/>
+<rect class="l1" x="146" y="126"/>
+<rect class="l1" x="146" y="142"/>
+<rect class="l1" x="146" y="158"/>
+<rect class="l0" x="146" y="174"/>
+<rect class="l0" x="146" y="190"/>
+<text x="162" y="83">Feb</text>
+<rect class="l0" x="162" y="94"/>
+<rect class="l1" x="162" y="110"/>
+<rect class="l1" x="162" y="126"/>
+<rect class="l1" x="162" y="142"/>
+<rect class="l1" x="162" y="158"/>
+<rect class="l1" x="162" y="174"/>
+<rect class="l0" x="162" y="190"/>
+<rect class="l0" x="178" y="94"/>
+<rect class="l0" x="178" y="110"/>
+<rect class="l1" x="178" y="126"/>
+<rect class="l1" x="178" y="142"/>
+<rect class="l0" x="178" y="158"/>
+<rect class="l1" x="178" y="174"/>
+<rect class="l0" x="178" y="190"/>
+<rect class="l0" x="194" y="94"/>
+<rect class="l0" x="194" y="110"/>
+<rect class="l0" x="194" y="126"/>
+<rect class="l1" x="194" y="142"/>
+<rect class="l0" x="194" y="158"/>
+<rect class="l1" x="194" y="174"/>
+<rect class="l0" x="194" y="190"/>
+<rect class="l0" x="210" y="94"/>
+<rect class="l0" x="210" y="110"/>
+<rect class="l1" x="210" y="126"/>
+<rect class="l1" x="210" y="142"/>
+<rect class="l0" x="210" y="158"/>
+<rect class="l1" x="210" y="174"/>
+<rect class="l0" x="210" y="190"/>
+<text x="226" y="83">Mar</text>
+<rect class="l0" x="226" y="94"/>
+<rect class="l0" x="226" y="110"/>
+<rect class="l0" x="226" y="126"/>
+<rect class="l0" x="226" y="142"/>
+<rect class="l0" x="226" y="158"/>
+<rect class="l1" x="226" y="174"/>
+<rect class="l0" x="226" y="190"/>
+<rect class="l0" x="242" y="94"/>
+<rect class="l1" x="242" y="110"/>
+<rect class="l1" x="242" y="126"/>
+<rect class="l1" x="242" y="142"/>
+<rect class="l1" x="242" y="158"/>
+<rect class="l0" x="242" y="174"/>
+<rect class="l0" x="242" y="190"/>
+<rect class="l0" x="258" y="94"/>
+<rect class="l0" x="258" y="110"/>
+<rect class="l0" x="258" y="126"/>
+<rect class="l0" x="258" y="142"/>
+<rect class="l1" x="258" y="158"/>
+<rect class="l1" x="258" y="174"/>
+<rect class="l0" x="258" y="190"/>
+<rect class="l0" x="274" y="94"/>
+<rect class="l1" x="274" y="110"/>
+<rect class="l0" x="274" y="126"/>
+<rect class="l1" x="274" y="142"/>
+<rect class="l1" x="274" y="158"/>
+<rect class="l1" x="274" y="174"/>
+<rect class="l0" x="274" y="190"/>
+<rect class="l0" x="290" y="94"/>
+<rect class="l1" x="290" y="110"/>
+<rect class="l1" x="290" y="126"/>
+<text x="290" y="83">Apr</text>
+<rect class="l1" x="290" y="142"/>
+<rect class="l0" x="290" y="158"/>
+<rect class="l0" x="290" y="174"/>
+<rect class="l1" x="290" y="190"/>
+<rect class="l1" x="306" y="94"/>
+<rect class="l0" x="306" y="110"/>
+<rect class="l1" x="306" y="126"/>
+<rect class="l0" x="306" y="142"/>
+<rect class="l0" x="306" y="158"/>
+<rect class="l0" x="306" y="174"/>
+<rect class="l0" x="306" y="190"/>
+<rect class="l0" x="322" y="94"/>
+<rect class="l1" x="322" y="110"/>
+<rect class="l1" x="322" y="126"/>
+<rect class="l1" x="322" y="142"/>
+<rect class="l1" x="322" y="158"/>
+<rect class="l0" x="322" y="174"/>
+<rect class="l0" x="322" y="190"/>
+<rect class="l1" x="338" y="94"/>
+<rect class="l1" x="338" y="110"/>
+<rect class="l1" x="338" y="126"/>
+<rect class="l1" x="338" y="142"/>
+<rect class="l2" x="338" y="158"/>
+<rect class="l1" x="338" y="174"/>
+<rect class="l2" x="338" y="190"/>
+<rect class="l1" x="354" y="94"/>
+<rect class="l1" x="354" y="110"/>
+<rect class="l1" x="354" y="126"/>
+<rect class="l2" x="354" y="142"/>
+<rect class="l1" x="354" y="158"/>
+<text x="354" y="83">May</text>
+<rect class="l2" x="354" y="174"/>
+<rect class="l1" x="354" y="190"/>
+<rect class="l1" x="370" y="94"/>
+<rect class="l2" x="370" y="110"/>
+<rect class="l3" x="370" y="126"/>
+<rect class="l1" x="370" y="142"/>
+<rect class="l2" x="370" y="158"/>
+<rect class="l2" x="370" y="174"/>
+<rect class="l1" x="370" y="190"/>
+<rect class="l1" x="386" y="94"/>
+<rect class="l1" x="386" y="110"/>
+<rect class="l2" x="386" y="126"/>
+<rect class="l1" x="386" y="142"/>
+<rect class="l2" x="386" y="158"/>
+<rect class="l1" x="386" y="174"/>
+<rect class="l1" x="386" y="190"/>
+<rect class="l1" x="402" y="94"/>
+<rect class="l1" x="402" y="110"/>
+<rect class="l1" x="402" y="126"/>
+<rect class="l1" x="402" y="142"/>
+<rect class="l1" x="402" y="158"/>
+<rect class="l1" x="402" y="174"/>
+<rect class="l0" x="402" y="190"/>
+<rect class="l0" x="418" y="94"/>
+<rect class="l1" x="418" y="110"/>
+<rect class="l1" x="418" y="126"/>
+<rect class="l1" x="418" y="142"/>
+<rect class="l2" x="418" y="158"/>
+<rect class="l1" x="418" y="174"/>
+<rect class="l1" x="418" y="190"/>
+<rect class="l1" x="434" y="94"/>
+<text x="434" y="83">Jun</text>
+<rect class="l1" x="434" y="110"/>
+<rect class="l1" x="434" y="126"/>
+<rect class="l1" x="434" y="142"/>
+<rect class="l1" x="434" y="158"/>
+<rect class="l0" x="434" y="174"/>
+<rect class="l1" x="434" y="190"/>
+<rect class="l1" x="450" y="94"/>
+<rect class="l1" x="450" y="110"/>
+<rect class="l1" x="450" y="126"/>
+<rect class="l3" x="450" y="142"/>
+<rect class="l1" x="450" y="158"/>
+<rect class="l1" x="450" y="174"/>
+<rect class="l1" x="450" y="190"/>
+<rect class="l1" x="466" y="94"/>
+<rect class="l2" x="466" y="110"/>
+<rect class="l1" x="466" y="126"/>
+<rect class="l2" x="466" y="142"/>
+<rect class="l1" x="466" y="158"/>
+<rect class="l2" x="466" y="174"/>
+<rect class="l1" x="466" y="190"/>
+<rect class="l1" x="482" y="94"/>
+<rect class="l1" x="482" y="110"/>
+<rect class="l1" x="482" y="126"/>
+<rect class="l2" x="482" y="142"/>
+<rect class="l1" x="482" y="158"/>
+<rect class="l1" x="482" y="174"/>
+<rect class="l1" x="482" y="190"/>
+<rect class="l1" x="498" y="94"/>
+<rect class="l1" x="498" y="110"/>
+<rect class="l1" x="498" y="126"/>
+<text x="498" y="83">Jul</text>
+<rect class="l1" x="498" y="142"/>
+<rect class="l1" x="498" y="158"/>
+<rect class="l1" x="498" y="174"/>
+<rect class="l1" x="498" y="190"/>
+<rect class="l1" x="514" y="94"/>
+<rect class="l1" x="514" y="110"/>
+<rect class="l1" x="514" y="126"/>
+<rect class="l1" x="514" y="142"/>
+<rect class="l1" x="514" y="158"/>
+<rect class="l2" x="514" y="174"/>
+<rect class="l1" x="514" y="190"/>
+<rect class="l1" x="530" y="94"/>
+<rect class="l1" x="530" y="110"/>
+<rect class="l1" x="530" y="126"/>
+<rect class="l1" x="530" y="142"/>
+<rect class="l1" x="530" y="158"/>
+<rect class="l1" x="530" y="174"/>
+<rect class="l1" x="530" y="190"/>
+<rect class="l1" x="546" y="94"/>
+<rect class="l1" x="546" y="110"/>
+<rect class="l1" x="546" y="126"/>
+<rect class="l1" x="546" y="142"/>
+<rect class="l1" x="546" y="158"/>
+<rect class="l1" x="546" y="174"/>
+<rect class="l1" x="546" y="190"/>
+<rect class="l1" x="562" y="94"/>
+<rect class="l1" x="562" y="110"/>
+<rect class="l1" x="562" y="126"/>
+<rect class="l1" x="562" y="142"/>
+<rect class="l1" x="562" y="158"/>
+<rect class="l0" x="562" y="174"/>
+<text x="562" y="83">Aug</text>
+<rect class="l1" x="562" y="190"/>
+<rect class="l1" x="578" y="94"/>
+<rect class="l1" x="578" y="110"/>
+<rect class="l1" x="578" y="126"/>
+<rect class="l1" x="578" y="142"/>
+<rect class="l0" x="578" y="158"/>
+<rect class="l1" x="578" y="174"/>
+<rect class="l1" x="578" y="190"/>
+<rect class="l1" x="594" y="94"/>
+<rect class="l1" x="594" y="110"/>
+<rect class="l1" x="594" y="126"/>
+<rect class="l1" x="594" y="142"/>
+<rect class="l1" x="594" y="158"/>
+<rect class="l1" x="594" y="174"/>
+<rect class="l1" x="594" y="190"/>
+<rect class="l1" x="610" y="94"/>
+<rect class="l1" x="610" y="110"/>
+<rect class="l1" x="610" y="126"/>
+<rect class="l0" x="610" y="142"/>
+<rect class="l1" x="610" y="158"/>
+<rect class="l1" x="610" y="174"/>
+<rect class="l1" x="610" y="190"/>
+<rect class="l1" x="626" y="94"/>
+<rect class="l1" x="626" y="110"/>
+<rect class="l1" x="626" y="126"/>
+<rect class="l1" x="626" y="142"/>
+<rect class="l1" x="626" y="158"/>
+<rect class="l1" x="626" y="174"/>
+<rect class="l1" x="626" y="190"/>
+<rect class="l1" x="642" y="94"/>
+<rect class="l1" x="642" y="110"/>
+<text x="642" y="83">Sep</text>
+<rect class="l1" x="642" y="126"/>
+<rect class="l3" x="642" y="142"/>
+<rect class="l2" x="642" y="158"/>
+<rect class="l1" x="642" y="174"/>
+<rect class="l1" x="642" y="190"/>
+<rect class="l0" x="658" y="94"/>
+<rect class="l1" x="658" y="110"/>
+<rect class="l3" x="658" y="126"/>
+<rect class="l2" x="658" y="142"/>
+<rect class="l2" x="658" y="158"/>
+<rect class="l1" x="658" y="174"/>
+<rect class="l4" x="658" y="190"/>
+<rect class="l4" x="674" y="94"/>
+<rect class="l4" x="674" y="110"/>
+<rect class="l4" x="674" y="126"/>
+<rect class="l4" x="674" y="142"/>
+<rect class="l2" x="674" y="158"/>
+<rect class="l1" x="674" y="174"/>
+<rect class="l1" x="674" y="190"/>
+<rect class="l1" x="690" y="94"/>
+<rect class="l1" x="690" y="110"/>
+<rect class="l1" x="690" y="126"/>
+<rect class="l2" x="690" y="142"/>
+<rect class="l1" x="690" y="158"/>
+<rect class="l1" x="690" y="174"/>
+<rect class="l1" x="690" y="190"/>
+<rect class="l1" x="706" y="94"/>
+<rect class="l1" x="706" y="110"/>
+<rect class="l1" x="706" y="126"/>
+<rect class="l1" x="706" y="142"/>
+<text x="706" y="83">Oct</text>
+<rect class="l2" x="706" y="158"/>
+<rect class="l1" x="706" y="174"/>
+<rect class="l1" x="706" y="190"/>
+<rect class="l0" x="722" y="94"/>
+<rect class="l1" x="722" y="110"/>
+<rect class="l1" x="722" y="126"/>
+<rect class="l1" x="722" y="142"/>
+<rect class="l2" x="722" y="158"/>
+<rect class="l1" x="722" y="174"/>
+<rect class="l1" x="722" y="190"/>
+<rect class="l0" x="738" y="94"/>
+<rect class="l0" x="738" y="110"/>
+<rect class="l0" x="738" y="126"/>
+<rect class="l3" x="738" y="142"/>
+<rect class="l1" x="738" y="158"/>
+<rect class="l1" x="738" y="174"/>
+<rect class="l1" x="738" y="190"/>
+<rect class="l1" x="754" y="94"/>
+<rect class="l4" x="754" y="110"/>
+<rect class="l1" x="754" y="126"/>
+<rect class="l1" x="754" y="142"/>
+<rect class="l1" x="754" y="158"/>
+<rect class="l1" x="754" y="174"/>
+<rect class="l0" x="754" y="190"/>
+<rect class="l0" x="770" y="94"/>
+<rect class="l0" x="770" y="110"/>
+<rect class="l0" x="770" y="126"/>
+<rect class="l0" x="770" y="142"/>
+<rect class="l1" x="770" y="158"/>
+<rect class="l1" x="770" y="174"/>
+<rect class="l0" x="770" y="190"/>
+<text x="786" y="83">Nov</text>
+<rect class="l0" x="786" y="94"/>
+<rect class="l0" x="786" y="110"/>
+<rect class="l0" x="786" y="126"/>
+<rect class="l0" x="786" y="142"/>
+<rect class="l0" x="786" y="158"/>
+<rect class="l0" x="786" y="174"/>
+<rect class="l1" x="786" y="190"/>
+<rect class="l0" x="802" y="94"/>
+<rect class="l0" x="802" y="110"/>
+<rect class="l0" x="802" y="126"/>
+<rect class="l1" x="802" y="142"/>
+<rect class="l1" x="802" y="158"/>
+<rect class="l1" x="802" y="174"/>
+<rect class="l0" x="802" y="190"/>
+<rect class="l0" x="818" y="94"/>
+<rect class="l0" x="818" y="110"/>
+<rect class="l1" x="818" y="126"/>
+<rect class="l1" x="818" y="142"/>
+<rect class="l1" x="818" y="158"/>
+<rect class="l0" x="818" y="174"/>
+<rect class="l0" x="818" y="190"/>
+<rect class="l0" x="834" y="94"/>
+<rect class="l1" x="834" y="110"/>
+<rect class="l1" x="834" y="126"/>
+<rect class="l1" x="834" y="142"/>
+<rect class="l1" x="834" y="158"/>
+<rect class="l1" x="834" y="174"/>
+<rect class="l1" x="834" y="190"/>
+<rect class="l1" x="850" y="94"/>
+<rect class="l2" x="850" y="110"/>
+<text x="850" y="83">Dec</text>
+<rect class="l3" x="850" y="126"/>
+<rect class="l1" x="850" y="142"/>
+<rect class="l1" x="850" y="158"/>
+<rect class="l1" x="850" y="174"/>
+<rect class="l1" x="850" y="190"/>
+<rect class="l2" x="866" y="94"/>
+<rect class="l3" x="866" y="110"/>
+<rect class="l2" x="866" y="126"/>
+<rect class="l1" x="866" y="142"/>
+<rect class="l1" x="866" y="158"/>
+<rect class="l1" x="866" y="174"/>
+<rect class="l1" x="866" y="190"/>
+<rect class="l1" x="882" y="94"/>
+<rect class="l1" x="882" y="110"/>
+<rect class="l3" x="882" y="126"/>
+<rect class="l2" x="882" y="142"/>
+<rect class="l0" x="882" y="158"/>
+<rect class="l1" x="882" y="174"/>
+<rect class="l1" x="882" y="190"/>
+<rect class="l1" x="898" y="94"/>
+<text x="22" y="122">Mon</text>
+<text x="22" y="154">Wed</text>
+<text x="22" y="186">Fri</text>
+<rect class="l0" x="758" y="222"/>
+<rect class="l1" x="775" y="222"/>
+<rect class="l2" x="792" y="222"/>
+<rect class="l3" x="809" y="222"/>
+<rect class="l4" x="826" y="222"/>
+<text x="704" y="234">Less</text><text x="851" y="234">More</text>
+<g class="satellite">
+ <path fill="#8affdf" opacity=".12" d="M72 63L60 206H85L73 63Z"/>
+ <path fill="#ffb56b" d="M53 53H92V57H53Z"/>
+ <path fill="#80c0d4" d="M51 50H64V60H51ZM81 50H94V60H81Z"/>
+ <path stroke="#393865" stroke-width="2" d="M57 50V60M87 50V60M51 55H64M81 55H94"/>
+ <path fill="#ffedbc" d="M67 48H78V60H67ZM69 61H76V63H69Z"/>
+ <path fill="#ec7990" d="M70 45H75V48H70Z"/>
+ <path fill="#206158" d="M70 51H75V56H70Z"/>
+ <path fill="#8affdf" d="M71 52H74V54H71Z"/>
+</g>
+</svg>
